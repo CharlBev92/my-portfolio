@@ -12,6 +12,7 @@ Charlotte Bevan's Portfolio: plain HTML and CSS, with no build step.
 | `projects/_template.html` | Starting point for a new project |
 | `css/style.css` | The one stylesheet used by every page |
 | `images/` | All images |
+| `files/` | Your CV. To update it, replace `charlotte-bevan-cv.pdf` with a new file of the same name |
 
 ## Edit text
 
